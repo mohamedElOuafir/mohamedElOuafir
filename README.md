@@ -2,7 +2,7 @@
 
 # Mohamed El Ouafir
 
-### Software Developer · Full-Stack Applications · Data & AI
+### Software Engineer · Full-Stack Applications · Data & AI
 
 I build practical web and mobile applications, backend services, and data-driven tools.  
 My projects span TypeScript, JavaScript, Python, Java, machine learning, and cloud-backed systems.
