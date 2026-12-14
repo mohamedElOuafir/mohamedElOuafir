@@ -36,6 +36,22 @@ I enjoy taking a project from its core idea through implementation: shaping the 
 | [Web Scraping Microservices](https://github.com/mohamedElOuafir/web-scraping-microservices) | Distributed scraping platform organized into backend services and a web frontend. | Java, Spring Boot, Kafka, React |
 | [Know Base Mobile](https://github.com/mohamedElOuafir/know-base-mobile) | Android client paired with backend and retrieval-augmented generation services. | Android, Java, Spring Boot, Python |
 
+## Project Preview
+
+A look at the event management interface:
+
+<p align="center">
+  <a href="https://github.com/mohamedElOuafir/Event-Management-App">
+    <img src="https://raw.githubusercontent.com/mohamedElOuafir/Event-Management-App/main/frontend/public/calendrier.png" alt="Event calendar interface" width="31%">
+  </a>
+  <a href="https://github.com/mohamedElOuafir/Event-Management-App">
+    <img src="https://raw.githubusercontent.com/mohamedElOuafir/Event-Management-App/main/frontend/public/evenement.png" alt="Event management interface" width="31%">
+  </a>
+  <a href="https://github.com/mohamedElOuafir/Event-Management-App">
+    <img src="https://raw.githubusercontent.com/mohamedElOuafir/Event-Management-App/main/frontend/public/un-evenement.png" alt="Event details interface" width="31%">
+  </a>
+</p>
+
 ## More Projects
 
 - [Employee Attrition & Salary Prediction](https://github.com/mohamedElOuafir/Employee-Attrition-Salary-Prediction) — analysis and predictive modeling with the IBM HR Analytics dataset.
